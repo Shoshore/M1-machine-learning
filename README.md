@@ -1,9 +1,6 @@
 # Projet M1 Machine Learning
 
-# Projet M1 Machine Learning
-
-
-## Tasks
+## Authors :
 
 ### Clément B
 
@@ -12,24 +9,6 @@
 ### Clément S
 
 ### Ferdinand S
-
-- [x] Create requirements file
-
-### Yanis B
-
-- [X] Read the Scientific paper and summarize it
-- [X] Train model : Naïve Bayes
-- [X] Train model : K-NN
-- [X] Train model : VMs
-- [X] Train model : random forest
-
-### Unassigned
-
-- [ ] Train model : Decision Tree
-- [ ] Treat the data to remove emojis, insert links, ...
-- [ ] Create a visual for the input data
-- [ ] Create a visual for the results
-- [ ] Write report in Typst
 
 ## Setup to use the project
 
