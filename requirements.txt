@@ -1,0 +1,13 @@
+ipykernel==7.0.0a2
+ipython==8.18.1
+matplotlib==3.9.4
+numpy== 2.0.2
+optuna==4.7.0
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.13.1
+seaborn==0.13.2
+nltk==3.9.2
+emoji==2.15.0
+spacy==3.8.12
+typst==0.14.8

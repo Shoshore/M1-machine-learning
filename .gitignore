@@ -1,0 +1,8 @@
+.venv
+.cache
+.vscode
+.ipynb_checkpoints
+*/__pycache__/
+
+**.pdf
+video/
