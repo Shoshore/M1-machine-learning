@@ -38,3 +38,16 @@ source .venv/bin/activate
 ```sh
 pip3 install -r requirements.txt
 ```
+
+## Result :
+### Dataset
+![](./report/images/representation_overall.png)
+![](./report/images/representation_scientific.png)
+### Gaussian
+![](./report/images/gaussian_lowercase.png)
+# Random Forest
+![](./report/images/random_forest_train_scores.png)
+# KNN
+![](./report/images/best_knn.png)
+# Vecotr machine
+![](./report/images/vector_machine_test_15iter.svg)
